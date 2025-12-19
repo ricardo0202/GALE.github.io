@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería File API | Ricardo Maldonado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>📸 Galería de Imágenes</h1>
+        <p class="subtitle">File API Demo</p>
+        <p class="author">by Ricardo Maldonado</p>
+    </header>
+
+    <div class="upload-area" id="uploadArea">
+        <input type="file" id="fileInput" accept="image/*" multiple hidden>
+        <div class="upload-content">
+            <span class="icon">☁️</span>
+            <p>Arrastra imágenes aquí</p>
+            <button id="browseBtn">Seleccionar Archivos</button>
+            <small>JPG · PNG · GIF · WEBP</small>
+        </div>
+    </div>
+
+    <div class="stats" id="stats">
+        <span>📷 Imágenes: <strong id="totalImages">0</strong></span>
+        <span>💾 Tamaño: <strong id="totalSize">0 KB</strong></span>
+        <button id="clearAll">🗑 Limpiar</button>
+    </div>
+
+    <div class="gallery" id="gallery"></div>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-box">
+        <button id="closeModal">✖</button>
+        <img id="modalImg">
+        <div class="modal-info" id="modalInfo"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

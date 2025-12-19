@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #1e3a8a, #312e81);
+    color: white;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    opacity: .9;
+}
+
+.author {
+    font-size: 13px;
+    opacity: .7;
+}
+
+.upload-area {
+    border: 2px dashed #93c5fd;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    background: rgba(255,255,255,.05);
+    transition: .3s;
+}
+
+.upload-area.drag {
+    background: rgba(255,255,255,.15);
+    transform: scale(1.02);
+}
+
+.upload-content .icon {
+    font-size: 50px;
+}
+
+.upload-content button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background: #22c55e;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,.3);
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.stats button {
+    background: #ef4444;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.photo {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.photo img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    transition: .3s;
+}
+
+.photo:hover img {
+    transform: scale(1.1);
+}
+
+.photo span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0,0,0,.6);
+    font-size: 12px;
+    padding: 5px;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.7);
+}
+
+.modal-box {
+    margin: auto;
+    background: #020617;
+    padding: 15px;
+    border-radius: 15px;
+    z-index: 2;
+    max-width: 90%;
+}
+
+.modal-box img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.modal-info {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+#closeModal {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
